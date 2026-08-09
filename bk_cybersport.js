@@ -115,8 +115,8 @@ const app = async () => {
       }
       // =========================================================
 
-      let championShipSport = championShipName.split(". ")[1].trim();
-      let championShipTurnament = championShipName.split(". ")[2]?.split("(")[0].trim();
+      let championShipSport = championShipName.split(". ")[0].trim();
+      let championShipTurnament = championShipName.split(". ")[1]?.split("(")[0].trim();
       let championShipDate = null;
       let championShipLineTime = null;
 
